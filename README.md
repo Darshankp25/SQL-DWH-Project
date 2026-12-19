@@ -1,5 +1,4 @@
 # SQL-DWH-Project
-Building modren data warehouse project with SQL server
 
 Welcome to the **Data Warehouse and Analytics Project** repository! 🚀
 
