@@ -22,7 +22,6 @@ This project involves:
 1. **Data Architecture**: Designing a Modern Data Warehouse Using Medallion Architecture **Bronze**, **Silver**, and **Gold** layers.
 2. **ETL Pipelines**: Extracting, transforming, and loading data from source systems into the warehouse.
 3. **Data Modeling**: Developing fact and dimension tables optimized for analytical queries.
-4. **Analytics & Reporting**: Creating SQL-based reports and dashboards for actionable insights.
 
 🎯 This repository showcase expertise in:
 - SQL Development
@@ -30,8 +29,7 @@ This project involves:
 - Data Engineering  
 - ETL Pipeline Developer  
 - Data Modeling  
-- Data Analytics  
-
+ 
 ---
 
 ## 🚀 Project Requirements
@@ -57,9 +55,9 @@ This project is licensed under the [MIT License](LICENSE). You are free to use, 
 ## 🌟 About Me
 
 Hi there! I'm **Darshan K P**,
-A young, dumb, broke, graduated. Who is passionated about data and enjoy breaking down messy, real-world problems into structured, step-by-step systems—whether that’s querying large datasets or debugging database connections.
+a young, dumb, broke graduate kid who happens to be obsessed with data. I enjoy breaking down messy, real-world problems into structured, step-by-step systems, whether that’s querying massive datasets or debugging stubborn database connections.
 
-- 🛠️ **Core Focus:** Data Analytics and SQL Optimization
+- 📊 **What I do:** Turn raw data into clear, actionable insights using SQL, Python, and Excel
 - 🚀 **Building:** Hands-on projects spanning analytics
 - 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/darshan-k-p )
 
